@@ -1,3 +1,1 @@
-name = input("mi a neved? ")
-print(f"Hello, {name}!")
-input()
+print("Hello, Paks II!")
